@@ -8,7 +8,6 @@
         <EnableDynamicLoading>true</EnableDynamicLoading>
         <!-- Compile against oldest supported API -->
 		<!-->Sts2DllRoot>D:\[Tool] Godot\STS2dll\v0.107</Sts2DllRoot -->
-        <IntermediateOutputPath>.godot\mono\temp\obj\$(Configuration)\loader\</IntermediateOutputPath>
     </PropertyGroup>
 	<PropertyGroup>
 		<Version>0.5.6</Version>

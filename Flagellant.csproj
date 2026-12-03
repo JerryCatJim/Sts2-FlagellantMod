@@ -100,8 +100,8 @@
 		<!-- NuGet获取，注意版本是否一致，不一致手动更改Version -->
 		<PackageReference Include="Alchyr.Sts2.BaseLib" Version="*" />
 		<Reference Include="DD2ModConfig">
-		  <HintPath>..\..\Steam\steamapps\common\Slay the Spire 2\mods\DD2ModConfig\lib\$(Sts2ApiCompat)\DD2ModConfig.dll</HintPath>
-		  <Private>false</Private>
+		    <HintPath>..\..\Steam\steamapps\common\Slay the Spire 2\mods\DD2ModConfig\lib\$(Sts2ApiCompat)\DD2ModConfig.dll</HintPath>
+		    <Private>false</Private>
 		</Reference>
 		<Reference Include="GodotSharp">
 			<HintPath>$(Sts2DataDir)/GodotSharp.dll</HintPath>
@@ -121,7 +121,7 @@
 
 	<ItemGroup>
 		<Compile Remove="Flagellant/**" />
-		<Compile Remove="shaders/**" />
+		<Compile Remove="Flagellant.Loader\**" />
 		<EmbeddedResource Remove="Flagellant/**" />
 		<EmbeddedResource Remove="shaders/**" />
 	</ItemGroup>
