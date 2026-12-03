@@ -1,0 +1,30 @@
+<Project Sdk="Microsoft.NET.Sdk">
+    <PropertyGroup>
+        <TargetFramework>net9.0</TargetFramework>
+        <ImplicitUsings>enable</ImplicitUsings>
+        <Nullable>enable</Nullable>
+        <AssemblyName>Flagellant.Loader</AssemblyName>
+        <RootNamespace>Flagellant.Loader</RootNamespace>
+        <EnableDynamicLoading>true</EnableDynamicLoading>
+        <!-- Compile against oldest supported API -->
+		<!-->Sts2DllRoot>D:\[Tool] Godot\STS2dll\v0.107</Sts2DllRoot -->
+        <IntermediateOutputPath>.godot\mono\temp\obj\$(Configuration)\loader\</IntermediateOutputPath>
+    </PropertyGroup>
+	<PropertyGroup>
+		<Version>0.5.6</Version>
+		<FileVersion>0.5.6</FileVersion>
+		<AssemblyVersion>0.0.1</AssemblyVersion>
+	</PropertyGroup>
+    <ItemGroup>
+      <Reference Include="0Harmony">
+        <HintPath>E:\Steam\steamapps\common\Slay the Spire 2\data_sts2_windows_x86_64\0Harmony.dll</HintPath>
+      </Reference>
+      <Reference Include="sts2">
+        <HintPath>E:\Steam\steamapps\common\Slay the Spire 2\data_sts2_windows_x86_64\sts2.dll</HintPath>
+      </Reference>
+    </ItemGroup>
+	<Target Name="CopyToModsFolderOnBuild" AfterTargets="PostBuildEvent">
+		<Message Text="Copying loader.dll and manifest to mods folder." Importance="high" />
+		<Copy SourceFiles="$(TargetPath)" DestinationFiles="E:\Steam\steamapps\common\Slay the Spire 2\mods\Flagellant\Flagellant.dll" />
+	</Target>
+</Project>
