@@ -26,5 +26,17 @@
   "FLAGELLANT-HIS_PRISON.title": "Его темница",
   "FLAGELLANT-HIS_PRISON.flavor": "[red]Душа, стремящаяся к боли, запертая в бессмертной оболочке.[/red]",
   "FLAGELLANT-HIS_PRISON.description": "Когда вы получаете урон от атаки, примените [blue]2[/blue] [gold]Яд[/gold] к атакующему.",
-  "SEA_GLASS.FLAGELLANT-FLAGELLANT.title": "Стекло боли"
+  "SEA_GLASS.FLAGELLANT-FLAGELLANT.title": "Стекло боли",
+  "FLAGELLANT-PATH_WANDERER.title": "Бродяга",
+  "FLAGELLANT-PATH_WANDERER.flavor": "[red]Искать... значит найти.[/red]",
+  "FLAGELLANT-PATH_WANDERER.description": "Одновременно может существовать только один путь. При подборе реликвии пути карты пути изменяются. При получении карт других путей они преобразуются в соответствующие карты текущего пути.",
+  "FLAGELLANT-PATH_SCOURGE.title": "Каратель",
+  "FLAGELLANT-PATH_SCOURGE.flavor": "[red]Я лишён всего, кроме скверны![/red]",
+  "FLAGELLANT-PATH_SCOURGE.description": "Увеличьте процент ОЗ, устанавливаемый при входе в [gold]Токсичность[/gold], на [blue]{AdditionalHpPercent}%[/blue].",
+  "FLAGELLANT-PATH_MANIAC.title": "Безумец",
+  "FLAGELLANT-PATH_MANIAC.flavor": "[red]Экстаз до последнего вздоха![/red]",
+  "FLAGELLANT-PATH_MANIAC.description": "В начале каждого боя вы получаете {UnyieldingPowerAmount} слоёв [gold]Непреклонный[/gold].",
+  "FLAGELLANT-PATH_EXANIMATE.title": "Мертвец",
+  "FLAGELLANT-PATH_EXANIMATE.flavor": "[red]Позвольте мне испытать горечь смерти![/red]",
+  "FLAGELLANT-PATH_EXANIMATE.description": "Если ваши ОЗ составляют [green]{LowHealthPercent}%[/green] или меньше, Когда вы применяете [gold]Яд[/gold] к врагам, примените дополнительно [blue]{IncreasePoisonAmount}[/blue] [gold]Яд[/gold]."
 }

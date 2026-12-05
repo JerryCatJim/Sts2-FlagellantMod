@@ -21,7 +21,6 @@ public sealed class UnyieldingPower : FlagellantPowerModel
     {
         if (canonicalPower != null && canonicalPower is DoomPower && amount > 0m && target == Owner)
         {
-            Flash();
             _shouldDecrease = true;
             modifiedAmount = 0;
             return true;

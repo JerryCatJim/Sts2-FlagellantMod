@@ -1,6 +1,7 @@
 using BaseLib.Utils;
 using DD2ModConfig.Code.Powers;
 using Flagellant.Code.Abstract;
+using Flagellant.Code.Cards.Keywords;
 using Flagellant.Code.Character;
 using MegaCrit.Sts2.Core.Commands;
 using MegaCrit.Sts2.Core.Entities.Cards;
@@ -10,15 +11,17 @@ using MegaCrit.Sts2.Core.Models;
 using MegaCrit.Sts2.Core.Models.Powers;
 using MegaCrit.Sts2.Core.ValueProps;
 
-namespace Flagellant.Code.Cards.Common;
+namespace Flagellant.Code.Cards.PathsAltered;
 
 [Pool(typeof(FlagellantCardPool))]
-public class AcidRain : FlagellantCardModel
+public class AcidRain_Wanderer : FlagellantCardModel
 {
+    protected override string CardName => "acid_rain";
+
     protected override bool ShouldGlowGoldInternal => HasAnyComboMarkedEnemy;
 
     private readonly Dictionary<Creature, bool> MarkedEnemies = new Dictionary<Creature, bool>();
-    public AcidRain() : base(1, CardType.Attack, CardRarity.Common, TargetType.AllEnemies)
+    public AcidRain_Wanderer() : base(1, CardType.Attack, CardRarity.Common, TargetType.AllEnemies)
     {
         WithDamage(4, 1);
         WithPoison(4, 1);
@@ -26,6 +29,12 @@ public class AcidRain : FlagellantCardModel
         WithAnimName("AcidRain");
         WithVar("ComboUpgraded", 3, 1);
         WithPower<ComboPower>(1);  //要注册过这个类型的值 才能在Formatter中正确解析{ComboPower:{comboIcons()}}等类似的格式
+        WithKeyword(FlagellantKeywords.Path);
+    }
+    protected AcidRain_Wanderer(int cost, CardType type, CardRarity rarity, TargetType target)
+        : base(cost, type, rarity, target)
+    {
+        // 里面什么都不写，全交给子类去自定义
     }
 
     protected override async Task OnPlay(PlayerChoiceContext choiceContext, CardPlay cardPlay)

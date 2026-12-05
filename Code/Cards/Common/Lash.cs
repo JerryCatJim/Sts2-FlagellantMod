@@ -1,5 +1,6 @@
 using BaseLib.Extensions;
 using BaseLib.Utils;
+using DD2ModConfig.Code.Powers;
 using Flagellant.Code.Abstract;
 using Flagellant.Code.Character;
 using MegaCrit.Sts2.Core.Commands;
@@ -19,6 +20,7 @@ public class Lash : FlagellantCardModel
         WithAnimName("Suffer");
         WithLossPercent(8);
         WithPower<RegenPower>(1);
+        WithStress(1);
         WithVars(new RepeatVar(2).WithUpgrade(1));
     }
 
@@ -27,6 +29,7 @@ public class Lash : FlagellantCardModel
         await PlayCardAnim();
         for(int i = 0; i < base.DynamicVars.Repeat.IntValue; i++)
         {
+            await CommonActions.ApplySelf<StressPower>(choiceContext, this);
             await CreatureCmd.Damage(choiceContext, Owner.Creature, GetLossPercentHp(), ValueProp.Unblockable | ValueProp.Unpowered | ValueProp.Move, this, cardPlay);
             await CommonActions.ApplySelf<RegenPower>(choiceContext, this);
         }

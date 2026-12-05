@@ -1,12 +1,9 @@
 using BaseLib.Utils;
-using DD2ModConfig.Code.Core;
 using Flagellant.Code.Abstract;
 using Flagellant.Code.Character;
 using Flagellant.Code.Powers;
-using Flagellant.Code.ResoluteOrMeltdown;
 using MegaCrit.Sts2.Core.Entities.Cards;
 using MegaCrit.Sts2.Core.GameActions.Multiplayer;
-using MegaCrit.Sts2.Core.Models;
 using MegaCrit.Sts2.Core.Models.Powers;
 
 namespace Flagellant.Code.Cards.Rare;
@@ -17,12 +14,10 @@ public class ScourgeForm : FlagellantCardModel
     public ScourgeForm() : base(3, CardType.Power, CardRarity.Rare, TargetType.Self)
     {
         WithAnimName("Deathless");
-        WithPower<ScourgeFormPower>(1);
+        WithPower<ScourgeFormPower>(25);
         WithPower<ToxicFormPower>(2);
         WithPowerTip<PoisonPower>();
-        WithTip(new TooltipSource((CardModel _) => RMHoverTipFactory.FromResoluteOrMeltdown<ToxicMeltdown>()));
         WithCostUpgradeBy(-1);
-        WithVar("AdditionalHpPercent", 15);
     }
 
     protected override async Task OnPlay(PlayerChoiceContext choiceContext, CardPlay cardPlay)

@@ -1,7 +1,10 @@
 using DD2ModConfig.Code.Helper;
 using Flagellant.Code.Config;
+using Flagellant.Code.Relics;
 using Godot;
 using MegaCrit.Sts2.Core.Entities.Creatures;
+using MegaCrit.Sts2.Core.Entities.Players;
+using MegaCrit.Sts2.Core.Models;
 using MegaCrit.Sts2.Core.Nodes.Combat;
 
 namespace Flagellant.Code.Helper;
@@ -76,5 +79,10 @@ public static class FlagellantHelper
             default:
                 return false;
         }
+    }
+    public static bool CheckIsTheLastPathRelic(Player player, RelicModel relicModel)
+    {
+        if (!relicModel.IsMutable) return false;
+        return player != null && player.Relics.LastOrDefault((RelicModel relic) => relic is PathWanderer) == relicModel;
     }
 }

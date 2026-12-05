@@ -1,7 +1,7 @@
 using BaseLib.Utils;
 using DD2ModConfig.Code.Helper;
 using DD2ModConfig.Code.Powers;
-using Flagellant.Code.Abstract;
+using Flagellant.Code.Cards.Keywords;
 using Flagellant.Code.Character;
 using MegaCrit.Sts2.Core.Commands;
 using MegaCrit.Sts2.Core.Entities.Cards;
@@ -14,14 +14,14 @@ using MegaCrit.Sts2.Core.Nodes.Rooms;
 using MegaCrit.Sts2.Core.Nodes.Vfx;
 using MegaCrit.Sts2.Core.ValueProps;
 
-namespace Flagellant.Code.Cards.Uncommon;
+namespace Flagellant.Code.Cards.PathsAltered;
 
 [Pool(typeof(FlagellantCardPool))]
-public class Sepsis : FlagellantCardModel
+public class Sepsis_Scourge : Sepsis_Wanderer
 {
     protected override bool ShouldGlowGoldInternal => HasAnyComboMarkedEnemy;
     protected override bool IsPlayable => HasAnyPoisonedEnemy;
-    public Sepsis() : base(2, CardType.Skill, CardRarity.Uncommon, TargetType.AnyEnemy)
+    public Sepsis_Scourge() : base(2, CardType.Skill, CardRarity.Uncommon, TargetType.AnyEnemy)
     {
         WithAnimName("Sepsis");
         WithVar("TriggerPoison", 2, 1);
@@ -41,6 +41,7 @@ public class Sepsis : FlagellantCardModel
                 return pp != null ? PoisonPowerHelper.CalculateTotalDamageByCount(pp, poisonTimes) : 0;
             }
             ));
+        WithKeyword(FlagellantKeywords.Path);
     }
     protected override async Task OnPlay(PlayerChoiceContext choiceContext, CardPlay cardPlay)
     {

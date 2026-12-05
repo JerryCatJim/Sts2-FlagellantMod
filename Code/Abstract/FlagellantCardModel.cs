@@ -96,6 +96,7 @@ public abstract class FlagellantCardModel(
     }
     #endregion PackedAttackCommands
 
+    protected virtual string CardName => Id.Entry.RemovePrefix().ToLowerInvariant();
     //Image size:
     //Normal art: 1000x760 (Using 500x380 should also work, it will simply be scaled.)
     //Full art: 606x852
@@ -103,11 +104,11 @@ public abstract class FlagellantCardModel(
     {
         get
         {
-            var path = $"{Id.Entry.RemovePrefix().ToLowerInvariant()}.png".CardImagePath();
+            var path = $"{CardName}.png".CardImagePath();
             if (FlagellantConfig.ShouldUseRemadeCardImage
-                && ResourceLoader.Exists($"{Id.Entry.RemovePrefix().ToLowerInvariant()}.png".RemadeCardImagePath()))
+                && ResourceLoader.Exists($"{CardName}.png".RemadeCardImagePath()))
             {
-                path = $"{Id.Entry.RemovePrefix().ToLowerInvariant()}.png".RemadeCardImagePath();
+                path = $"{CardName}.png".RemadeCardImagePath();
             }
             return ResourceLoader.Exists(path) ? path : "card.png".CardImagePath();
         }

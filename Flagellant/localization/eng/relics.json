@@ -26,5 +26,18 @@
   "FLAGELLANT-HIS_PRISON.title": "His Prison",
   "FLAGELLANT-HIS_PRISON.flavor": "[red]A soul that pursues pain, trapped in an undying shell.[/red]",
   "FLAGELLANT-HIS_PRISON.description": "Whenever you are hit by an attack, apply [blue]2[/blue] [gold]Poison[/gold] to the attacker.",
-  "SEA_GLASS.FLAGELLANT-FLAGELLANT.title": "Pain Glass"
+  "SEA_GLASS.FLAGELLANT-FLAGELLANT.title": "Pain Glass",
+  "FLAGELLANT-PATH_WANDERER.title": "Wanderer",
+  "FLAGELLANT-PATH_WANDERER.flavor": "[red]To seek is to find.[/red]",
+  "FLAGELLANT-PATH_WANDERER.description": "Only one Path can exist at a time.\nWhen you pick up Path relics, Path cards are transformed.\nWhen you gain other Path cards, they are converted into corresponding cards of your current Path.",
+  "FLAGELLANT-PATH_SCOURGE.title": "Scourge",
+  "FLAGELLANT-PATH_SCOURGE.flavor": "[red]I am purged of beauty, empty of all but blight![/red]",
+  "FLAGELLANT-PATH_SCOURGE.description": "Increase the HP percentage you are set to when entering [gold]Toxic[/gold] by [blue]{AdditionalHpPercent}%[/blue].",
+  "FLAGELLANT-PATH_MANIAC.title": "Maniac",
+  "FLAGELLANT-PATH_MANIAC.flavor": "[red]Sacrifice and sensation to the last![/red]",
+  "FLAGELLANT-PATH_MANIAC.description": "At the start of each combat，gain {UnyieldingPowerAmount} [gold]Unyielding[/gold].",
+  "FLAGELLANT-PATH_EXANIMATE.title": "Exanimate",
+  "FLAGELLANT-PATH_EXANIMATE.flavor": "[red]Let me but sample the bitter taste of death![/red]",
+  "FLAGELLANT-PATH_EXANIMATE.description": "If your HP is [green]{LowHealthPercent}%[/green] or less, whenever you apply [gold]Poison[/gold] to enemies, apply [blue]{IncreasePoisonAmount}[/blue] additional [gold]Poison[/gold]."
+
 }

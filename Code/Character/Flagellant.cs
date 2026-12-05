@@ -90,7 +90,11 @@ public class Flagellant : PlaceholderCharacterModel, IGetDD2CharacterType
 		ModelDb.Card<Fester>(),
     ];
 
-	public override IReadOnlyList<RelicModel> StartingRelics => [ModelDb.Relic<PainBox>()];
+	public override IReadOnlyList<RelicModel> StartingRelics => 
+    [
+        ModelDb.Relic<PainBox>(),
+        ModelDb.Relic<PathWanderer>()
+    ];
 
 	public override CardPoolModel CardPool => ModelDb.CardPool<FlagellantCardPool>();
 	public override RelicPoolModel RelicPool => ModelDb.RelicPool<FlagellantRelicPool>();

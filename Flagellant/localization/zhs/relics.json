@@ -26,5 +26,17 @@
   "FLAGELLANT-HIS_PRISON.title": "本我囚笼",
   "FLAGELLANT-HIS_PRISON.flavor": "[red]追求痛苦的灵魂被困在了不死的躯壳中。[/red]",
   "FLAGELLANT-HIS_PRISON.description": "每当你被攻击命中时，给予攻击者[blue]2[/blue]层[gold]中毒[/gold]。",
-  "SEA_GLASS.FLAGELLANT-FLAGELLANT.title": "痛苦玻璃"
+  "SEA_GLASS.FLAGELLANT-FLAGELLANT.title": "痛苦玻璃",
+  "FLAGELLANT-PATH_WANDERER.title": "漫游者道途",
+  "FLAGELLANT-PATH_WANDERER.flavor": "[red]寻找即是收获。[/red]",
+  "FLAGELLANT-PATH_WANDERER.description": "同时只能存在一个道途。\n拾起道途遗物时，道途卡牌会被变化。\n获得其他道途卡牌时，会将其转化为当前道途的对应卡牌。",
+  "FLAGELLANT-PATH_SCOURGE.title": "天灾道途",
+  "FLAGELLANT-PATH_SCOURGE.flavor": "[red]我已涤净美善，只剩腐蚀的空壳！[/red]",
+  "FLAGELLANT-PATH_SCOURGE.description": "你进入[gold]怨毒[/gold]时被设置为的生命值比例增加[blue]{AdditionalHpPercent}%[/blue]。",
+  "FLAGELLANT-PATH_MANIAC.title": "狂人道途",
+  "FLAGELLANT-PATH_MANIAC.flavor": "[red]牺牲一切，感受一切！[/red]",
+  "FLAGELLANT-PATH_MANIAC.description": "在每场战斗开始时，获得{UnyieldingPowerAmount}层[gold]不屈[/gold]。",
+  "FLAGELLANT-PATH_EXANIMATE.title": "躯壳道途",
+  "FLAGELLANT-PATH_EXANIMATE.flavor": "[red]让我尝尝死亡的苦涩吧！[/red]",
+  "FLAGELLANT-PATH_EXANIMATE.description": "若你的生命小于等于[green]{LowHealthPercent}%[/green]，则每当你给予敌人[gold]中毒[/gold]时，多给予[blue]{IncreasePoisonAmount}[/blue]层。"
 }

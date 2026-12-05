@@ -33,7 +33,6 @@ public class PainBox : FlagellantRelicModel
         }
         if (Owner.Creature.CurrentHp <= amount) //已经是除去格挡值后的伤害了
         {
-            Flash();
             _amount = amount;
             return 0m;
         }

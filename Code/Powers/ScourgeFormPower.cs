@@ -1,12 +1,11 @@
 using DD2ModConfig.Code.Abstract;
-using DD2ModConfig.Code.Core;
 using Flagellant.Code.Abstract;
-using Flagellant.Code.ResoluteOrMeltdown;
-using MegaCrit.Sts2.Core.Combat;
+using MegaCrit.Sts2.Core.Entities.Cards;
 using MegaCrit.Sts2.Core.Entities.Creatures;
 using MegaCrit.Sts2.Core.Entities.Powers;
-using MegaCrit.Sts2.Core.HoverTips;
-using MegaCrit.Sts2.Core.Localization.DynamicVars;
+using MegaCrit.Sts2.Core.Models;
+using MegaCrit.Sts2.Core.Models.Powers;
+using MegaCrit.Sts2.Core.ValueProps;
 
 namespace Flagellant.Code.Powers;
 
@@ -14,25 +13,21 @@ public sealed class ScourgeFormPower : FlagellantPowerModel, IModifyHpPercentEnt
 {
     public override PowerType Type => PowerType.Buff;
 
-    public override PowerStackType StackType => PowerStackType.Single;
+    public override PowerStackType StackType => PowerStackType.Counter;
 
-    protected override IEnumerable<IHoverTip> ExtraHoverTips =>
-    [
-        RMHoverTipFactory.FromResoluteOrMeltdown<ToxicMeltdown>()
-    ];
-    protected override IEnumerable<DynamicVar> CanonicalVars =>
-    [
-        new DynamicVar("AdditionalHpPercent", 15)
-    ];
-
-    public bool TryModifyHpPercentEnterToxicAdditional(Creature creature, decimal amount, out decimal modifiedAmount, bool silent)
+    public override decimal ModifyDamageMultiplicative(Creature? target, decimal amount, ValueProp props, Creature? dealer, CardModel? cardSource, CardPlay? cardPlay)
     {
-        if (amount <= 0m || Owner.CombatState == null || CombatManager.Instance.IsOverOrEnding || creature == null || creature != Owner)
+        if (props.HasFlag(ValueProp.Unpowered) || base.Owner.CombatState == null)
         {
-            modifiedAmount = amount;
-            return false;
+            return 1m;
         }
-        modifiedAmount = amount + DynamicVars["AdditionalHpPercent"].BaseValue;
-        return false;
+
+        if (target == base.Owner)
+        {
+            decimal damageMulti = 1m - (decimal)base.Amount / 100m;
+            //如果自己打自己应该把伤害倍数乘起来，虽然一般不会这样，但还是做一下计算
+            return base.Owner.HasPower<DoomPower>() ? damageMulti : 1m;
+        }
+        return 1m;
     }
 }

@@ -6,6 +6,7 @@ using Flagellant.Code.Character;
 using MegaCrit.Sts2.Core.Combat;
 using MegaCrit.Sts2.Core.Commands;
 using MegaCrit.Sts2.Core.Entities.Creatures;
+using MegaCrit.Sts2.Core.Entities.Players;
 using MegaCrit.Sts2.Core.Entities.Relics;
 using MegaCrit.Sts2.Core.GameActions.Multiplayer;
 using MegaCrit.Sts2.Core.HoverTips;
@@ -35,7 +36,6 @@ public class DarkImpulse : FlagellantRelicModel
         }
         if (Owner.Creature.CurrentHp <= amount) //已经是除去格挡值后的伤害了
         {
-            Flash();
             _amount = amount;
             return 0m;
         }
@@ -57,9 +57,9 @@ public class DarkImpulse : FlagellantRelicModel
             await PowerCmd.Apply<StressPower>(new ThrowingPlayerChoiceContext(), Owner.Creature, 5, Owner.Creature, null, true);
         }
     }*/
-    public override async Task BeforeSideTurnStart(PlayerChoiceContext choiceContext, CombatSide side, IReadOnlyList<Creature> participants, ICombatState combatState)
+    public override async Task AfterPlayerTurnStartEarly(PlayerChoiceContext choiceContext, Player player)
     {
-        if (participants.Contains(base.Owner.Creature) && base.Owner.PlayerCombatState != null && base.Owner.PlayerCombatState.TurnNumber == 1)
+        if (player == Owner && base.Owner.PlayerCombatState != null && base.Owner.PlayerCombatState.TurnNumber == 1)
         {
             Flash();
             await PowerCmd.Apply<StressPower>(new ThrowingPlayerChoiceContext(), Owner.Creature, 5, Owner.Creature, null);

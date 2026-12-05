@@ -13,8 +13,8 @@ public class Trudge : FlagellantCardModel
 {
     public Trudge() : base(2, CardType.Attack, CardRarity.Uncommon, TargetType.AnyEnemy)
     {
-        WithHealingPercent(10, 3);
-        WithDamage(10, 3);
+        WithHealingPercent(12, 3);
+        WithDamage(12, 3);
         WithPower<ComboPower>(1);
     }
 
