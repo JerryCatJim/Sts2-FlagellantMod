@@ -14,7 +14,7 @@ namespace Flagellant.Code.Relics;
 [Pool(typeof(FlagellantRelicPool))]
 public class PathExanimate : PathWanderer
 {
-    public override RelicRarity Rarity => RelicRarity.Uncommon;
+    public override RelicRarity Rarity => RelicRarity.Ancient;
     public override VariantType PathType => VariantType.Exanimate;
 
     protected override IEnumerable<IHoverTip> ExtraHoverTips =>

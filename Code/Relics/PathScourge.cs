@@ -15,7 +15,7 @@ namespace Flagellant.Code.Relics;
 [Pool(typeof(FlagellantRelicPool))]
 public class PathScourge : PathWanderer, IModifyHpPercentEnterToxicAdditional
 {
-    public override RelicRarity Rarity => RelicRarity.Rare;
+    public override RelicRarity Rarity => RelicRarity.Ancient;
     public override VariantType PathType => VariantType.Scourge;
 
     protected override IEnumerable<IHoverTip> ExtraHoverTips =>

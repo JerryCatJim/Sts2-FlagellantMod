@@ -29,5 +29,8 @@
   "FLAGELLANT-PATH_MANIAC.description": "在每场战斗开始时，获得{UnyieldingPowerAmount}层[gold]不屈[/gold]。",
   "FLAGELLANT-PATH_EXANIMATE.title": "躯壳道途",
   "FLAGELLANT-PATH_EXANIMATE.flavor": "[red]让我尝尝死亡的苦涩吧！[/red]",
-  "FLAGELLANT-PATH_EXANIMATE.description": "若你的生命小于等于[green]{LowHealthPercent}%[/green]，则每当你给予敌人[gold]中毒[/gold]时，多给予[blue]{IncreasePoisonAmount}[/blue]层。"
+  "FLAGELLANT-PATH_EXANIMATE.description": "若你的生命小于等于[green]{LowHealthPercent}%[/green]，则每当你给予敌人[gold]中毒[/gold]时，多给予[blue]{IncreasePoisonAmount}[/blue]层。",
+  "FLAGELLANT-PATH_CHANGE_DISPLAYER.title": "新的道途",
+  "FLAGELLANT-PATH_CHANGE_DISPLAYER.flavor": "[red]这个人很懒，什么也没写。[/red]",
+  "FLAGELLANT-PATH_CHANGE_DISPLAYER.description": "选择一个新的道途。"
 }

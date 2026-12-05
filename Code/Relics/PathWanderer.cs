@@ -2,11 +2,13 @@ using BaseLib.Utils;
 using Flagellant.Code.Abstract;
 using Flagellant.Code.Character;
 using Flagellant.Code.Helper;
+using Flagellant.Code.RestSiteOptions;
 using MegaCrit.Sts2.Core.Combat;
 using MegaCrit.Sts2.Core.Commands;
 using MegaCrit.Sts2.Core.Entities.Cards;
 using MegaCrit.Sts2.Core.Entities.Players;
 using MegaCrit.Sts2.Core.Entities.Relics;
+using MegaCrit.Sts2.Core.Entities.RestSite;
 using MegaCrit.Sts2.Core.Logging;
 using MegaCrit.Sts2.Core.Models;
 using MegaCrit.Sts2.Core.Runs;
@@ -16,7 +18,8 @@ namespace Flagellant.Code.Relics;
 [Pool(typeof(FlagellantRelicPool))]
 public class PathWanderer : FlagellantRelicModel
 {
-    public override RelicRarity Rarity => RelicRarity.Starter;
+    public override bool IsStackable => true;  //遗物可以在本局游戏重复出现
+    public override RelicRarity Rarity => RelicRarity.Ancient;
     public virtual VariantType PathType => VariantType.Wanderer;
 
     private bool IsOtherPathCard(CardModel card)
@@ -160,5 +163,15 @@ public class PathWanderer : FlagellantRelicModel
             IsOtherPathCard(card) &&
             !(IsWandererPathCard(card) && !VariantHelper.HasVariant(card, PathType))).ToList();
         return options.Except(FilterList);
+    }
+    // 在火堆增加切换道途选项
+    public override bool TryModifyRestSiteOptions(Player player, ICollection<RestSiteOption> options)
+    {
+        if (player != base.Owner)
+        {
+            return false;
+        }
+        options.Add(new ChangePathRestSiteOption(player));
+        return true;
     }
 }

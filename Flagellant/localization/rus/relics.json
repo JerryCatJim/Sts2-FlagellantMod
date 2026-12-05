@@ -29,5 +29,8 @@
   "FLAGELLANT-PATH_MANIAC.description": "В начале каждого боя вы получаете {UnyieldingPowerAmount} слоёв [gold]Непреклонный[/gold].",
   "FLAGELLANT-PATH_EXANIMATE.title": "Мертвец",
   "FLAGELLANT-PATH_EXANIMATE.flavor": "[red]Позвольте мне испытать горечь смерти![/red]",
-  "FLAGELLANT-PATH_EXANIMATE.description": "Если ваши ОЗ составляют [green]{LowHealthPercent}%[/green] или меньше, Когда вы применяете [gold]Яд[/gold] к врагам, примените дополнительно [blue]{IncreasePoisonAmount}[/blue] [gold]Яд[/gold]."
+  "FLAGELLANT-PATH_EXANIMATE.description": "Если ваши ОЗ составляют [green]{LowHealthPercent}%[/green] или меньше, Когда вы применяете [gold]Яд[/gold] к врагам, примените дополнительно [blue]{IncreasePoisonAmount}[/blue] [gold]Яд[/gold].",
+  "FLAGELLANT-PATH_CHANGE_DISPLAYER.title": "Новый путь",
+  "FLAGELLANT-PATH_CHANGE_DISPLAYER.flavor": "[red]Этот человек ленивый и ничего не пишет.[/red]",
+  "FLAGELLANT-PATH_CHANGE_DISPLAYER.description": "Выберите новый путь."
 }
