@@ -33,7 +33,7 @@ public class MentalDeviation : FlagellantCardModel
             {
                 await PowerCmd.ModifyAmount(choiceContext, comboP, -1, base.Owner.Creature, this);
                 await CommonActions.ApplySelf<StressPower>(choiceContext, this);
-                await CommonActions.Draw(this, choiceContext);
+                await CardPileCmd.Draw(choiceContext, base.DynamicVars.Cards.BaseValue, base.Owner);
             }
         }
     }

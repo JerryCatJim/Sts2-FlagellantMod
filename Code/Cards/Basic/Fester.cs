@@ -34,7 +34,7 @@ public class Fester : FlagellantCardModel
         {
             //DO NOT use Decrement or Remove, Need receive the applier to trigger ComboPower amount decreased Event by "AfterComboChanged"(IAfterComboChanged Interface).
             await PowerCmd.ModifyAmount(choiceContext, comboP, -1, Owner.Creature, this);
-            await CommonActions.Draw(this, choiceContext);
+            await CardPileCmd.Draw(choiceContext, base.DynamicVars.Cards.BaseValue, base.Owner);
             await CreatureCmd.Heal(Owner.Creature, GetHealingPercentHp());
         }
     }

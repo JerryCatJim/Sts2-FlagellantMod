@@ -2,6 +2,7 @@ using BaseLib.Utils;
 using DD2ModConfig.Code.Powers;
 using Flagellant.Code.Abstract;
 using Flagellant.Code.Character;
+using MegaCrit.Sts2.Core.Commands;
 using MegaCrit.Sts2.Core.Entities.Cards;
 using MegaCrit.Sts2.Core.GameActions.Multiplayer;
 
@@ -19,7 +20,7 @@ public class SetbacksToCourage : FlagellantCardModel
     protected override async Task OnPlay(PlayerChoiceContext choiceContext, CardPlay cardPlay)
     {
         await CommonActions.ApplySelf<StressPower>(choiceContext, this);
-        await CommonActions.Draw(this, choiceContext);
+        await CardPileCmd.Draw(choiceContext, base.DynamicVars.Cards.BaseValue, base.Owner);
         base.DynamicVars["StressPower"].BaseValue += 1m;
         base.EnergyCost.AddThisCombat(1);
     }

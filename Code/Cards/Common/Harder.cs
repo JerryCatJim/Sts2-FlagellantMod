@@ -30,6 +30,6 @@ public class Harder : FlagellantCardModel
         {
             await PowerCmd.ModifyAmount(choiceContext, doomP, -DD2Hooks.ModifyHealingHp(base.Owner.Creature, healNum), Owner.Creature, this);
         }
-        await CommonActions.Draw(this, choiceContext);
+        await CardPileCmd.Draw(choiceContext, base.DynamicVars.Cards.BaseValue, base.Owner);
     }
 }

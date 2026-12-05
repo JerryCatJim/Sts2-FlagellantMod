@@ -53,6 +53,6 @@ public class PsychologyConsulting : FlagellantCardModel
                 await CreatureCmd.Heal(Owner.Creature, healingAmount);
             }
         }
-        await CommonActions.Draw(this, choiceContext);
+        await CardPileCmd.Draw(choiceContext, base.DynamicVars.Cards.BaseValue, base.Owner);
     }
 }

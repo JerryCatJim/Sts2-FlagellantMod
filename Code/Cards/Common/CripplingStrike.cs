@@ -28,7 +28,7 @@ public class CripplingStrike : FlagellantCardModel
 
         await CardAttackWithCustomAnim(this, cardPlay).Execute(choiceContext);
         await CommonActions.Apply<PoisonPower>(choiceContext, cardPlay.Target, this);
-        await CommonActions.Draw(this, choiceContext);
+        await CardPileCmd.Draw(choiceContext, base.DynamicVars.Cards.BaseValue, base.Owner);
         await CreatureCmd.Damage(choiceContext, Owner.Creature, GetLossPercentHp(), ValueProp.Unblockable | ValueProp.Unpowered | ValueProp.Move, this, cardPlay);
     }
 }

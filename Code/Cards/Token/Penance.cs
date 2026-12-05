@@ -31,7 +31,7 @@ public class Penance : FlagellantCardModel
             await PlayCardAnim();
         }
         await CommonActions.ApplySelf<StressPower>(choiceContext, this);
-        await CommonActions.Draw(this, choiceContext);
+        await CardPileCmd.Draw(choiceContext, base.DynamicVars.Cards.BaseValue, base.Owner);
         await CreatureCmd.Damage(choiceContext, Owner.Creature, GetLossPercentHp(), ValueProp.Unblockable | ValueProp.Unpowered | ValueProp.Move, this, cardPlay);
     }
 
