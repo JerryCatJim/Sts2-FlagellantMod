@@ -5,15 +5,6 @@
   "FLAGELLANT-DARK_IMPULSE.title": "Dark Impulse",
   "FLAGELLANT-DARK_IMPULSE.flavor": "[red]Embracing the dark to serve the light.[/red]",
   "FLAGELLANT-DARK_IMPULSE.description": "Whenever you take a [red]Deathblow[/red] in combat, gain [gold]Doom[/gold] equal to damage instead. At the start of each combat, gain [blue]5[/blue] [gold]Stress[/gold]. At the end of combat, remove all your [gold]Stress[/gold].",
-  "FLAGELLANT-BARRISTANS_HEAD.title": "Barristan's Head",
-  "FLAGELLANT-BARRISTANS_HEAD.flavor": "[red]Price of pride.[/red]",
-  "FLAGELLANT-BARRISTANS_HEAD.description": "At the end of your turn, gain [gold]Block[/gold] equal to your [gold]Stress[/gold].",
-  "FLAGELLANT-DISMASS_HEAD.title": "Dismas's Head",
-  "FLAGELLANT-DISMASS_HEAD.flavor": "[red]Unfortunately, he will never get a second chance.[/red]",
-  "FLAGELLANT-DISMASS_HEAD.description": "Whenever you apply [gold]Combo[/gold], apply [blue]1[/blue] [gold]Vulnerable[/gold].",
-  "FLAGELLANT-JUNIAS_HEAD.title": "Junia's Head",
-  "FLAGELLANT-JUNIAS_HEAD.flavor": "[red]What did she do wrong?[/red]",
-  "FLAGELLANT-JUNIAS_HEAD.description": "Whenever you heal HP in combat, heal [blue]1[/blue] additional HP.",
   "FLAGELLANT-THRILLING_TABLET.title": "Thrilling Tablet",
   "FLAGELLANT-THRILLING_TABLET.flavor": "[red]Cold allies turn into warm max HP.[/red]",
   "FLAGELLANT-THRILLING_TABLET.description": "Upon pickup, double your Max HP and heal all of your HP.",
@@ -39,5 +30,4 @@
   "FLAGELLANT-PATH_EXANIMATE.title": "Exanimate",
   "FLAGELLANT-PATH_EXANIMATE.flavor": "[red]Let me but sample the bitter taste of death![/red]",
   "FLAGELLANT-PATH_EXANIMATE.description": "If your HP is [green]{LowHealthPercent}%[/green] or less, whenever you apply [gold]Poison[/gold] to enemies, apply [blue]{IncreasePoisonAmount}[/blue] additional [gold]Poison[/gold]."
-
 }
