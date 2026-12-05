@@ -15,16 +15,18 @@ namespace Flagellant.Code.Cards.PathsAltered;
 public class LashsGift_Exanimate : LashsGift_Wanderer
 {
     protected override bool IsPlayable => IsLowHealth();
-    protected override bool ShouldGlowGoldInternal => Owner.HasPower<VulnerablePower>() || Owner.HasPower<WeakPower>() || Owner.HasPower<FrailPower>();
+    protected override bool ShouldGlowGoldInternal => 
+        Owner.HasPower<VulnerablePower>() || Owner.HasPower<WeakPower>() || Owner.HasPower<FrailPower>() || (Owner.HasPower<DoomPower>() && IsUpgraded);
     public LashsGift_Exanimate() : base(0, CardType.Skill, CardRarity.Uncommon, TargetType.Self)
     {
         WithAnimName("Lash");
         WithPowerTip<VulnerablePower>();
         WithPowerTip<WeakPower>();
         WithPowerTip<FrailPower>();
+        WithPowerTip<DoomPower>();
         WithPower<AddComboPower>(1, 1);
         WithPower<ComboPower>(1);
-        WithKeyword(CardKeyword.Exhaust, UpgradeType.Remove);
+        WithKeyword(CardKeyword.Exhaust);
         WithKeyword(FlagellantKeywords.Path);
     }
 
@@ -34,12 +36,21 @@ public class LashsGift_Exanimate : LashsGift_Wanderer
         await CommonActions.ApplySelf<AddComboPower>(choiceContext, this);
         List<PowerModel> OriginalList = new List<PowerModel>()
         {
-            cardPlay.Target.GetPower<VulnerablePower>(),
-            cardPlay.Target.GetPower<WeakPower>(),
-            cardPlay.Target.GetPower<FrailPower>()
+            Owner.Creature.GetPower<VulnerablePower>(),
+            Owner.Creature.GetPower<WeakPower>(),
+            Owner.Creature.GetPower<FrailPower>()
         }
         .Where(p => p != null)
         .ToList();
+
+        if (base.IsUpgraded)
+        {
+            PowerModel? doomPower = Owner.Creature.GetPower<DoomPower>();
+            if (doomPower != null)
+            {
+                OriginalList.Add(doomPower);
+            }
+        }
 
         foreach (PowerModel power in OriginalList)
         {

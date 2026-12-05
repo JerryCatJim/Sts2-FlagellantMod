@@ -1,9 +1,5 @@
-using Flagellant.Code.Cards.Common;
 using Flagellant.Code.Cards.PathsAltered;
-using Flagellant.Code.Cards.Rare;
-using Flagellant.Code.Cards.Uncommon;
 using MegaCrit.Sts2.Core.Combat;
-using MegaCrit.Sts2.Core.Entities.Cards;
 using MegaCrit.Sts2.Core.Entities.Players;
 using MegaCrit.Sts2.Core.Logging;
 using MegaCrit.Sts2.Core.Models;
