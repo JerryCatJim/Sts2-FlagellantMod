@@ -21,8 +21,8 @@
   "FLAGELLANT-ACID_RAIN_WANDERER.description": "Нанести {Damage:diff()} урона и применить {PoisonPower:diff()} [gold]Яд[/gold] ко всем врагам.\n{ComboPower:comboIcons()}: урон и [gold]Яд[/gold] увеличены на {ComboUpgraded:diff()}.\nПотерять {LossPercent:diff()}%({LossCurrentHp:diff()}) текущих ОЗ.",
   "FLAGELLANT-MORE_MORE.title": "Ещё! Ещё!",
   "FLAGELLANT-MORE_MORE.description": "В начале вашего хода, получите {MoreMorePower:diff()} [gold]регенерации[/gold].",
-  "FLAGELLANT-SUFFER.title": "Страдание",
-  "FLAGELLANT-SUFFER.description": "Когда вы получаете [gold]Стресс[/gold], исцелите {HealingPercent:diff()}% ({HealingMaxHp:diff()}) ОЗ и удалите равное количество [gold]Злой рок[/gold].",
+  "FLAGELLANT-SUFFER_WANDERER.title": "Страдание",
+  "FLAGELLANT-SUFFER_WANDERER.description": "Когда вы получаете [gold]Стресс[/gold], исцелите {HealingPercent:diff()}% ({HealingMaxHp:diff()}) ОЗ и удалите равное количество [gold]Злой рок[/gold].",
   "FLAGELLANT-SEPSIS_WANDERER.title": "Сепсис",
   "FLAGELLANT-SEPSIS_WANDERER.description": "Нанести {Damage:diff()} урона.\nПрименить {PoisonPower:diff()} [gold]Яд[/gold].\nИсцелить {HealingPercent:diff()}%({HealingMaxHp:diff()}) ОЗ.",
   "FLAGELLANT-UNDYING.title": "Неумирающий",
@@ -196,5 +196,7 @@
   "FLAGELLANT-SEPSIS_EXANIMATE.title": "Сепсис (Безжизненный)",
   "FLAGELLANT-SEPSIS_EXANIMATE.description": "Запустить [gold]Яд[/gold] цели {TriggerPoison:diff()} раз{InCombat:({CalculatedPoisonDamage:diff()})|}.\nУстановить ваши текущие ОЗ на {SetHpPercent:diff()}% от ваших максимальных ОЗ.",
   "FLAGELLANT-SEPSIS_SCOURGE.title": "Сепсис (Бич)",
-  "FLAGELLANT-SEPSIS_SCOURGE.description": "Запустить [gold]Яд[/gold] цели {TriggerPoison:diff()} раз{InCombat:({CalculatedPoisonDamage:diff()})|}.\n{ComboPower:comboIcons()}: запустить ещё один раз."
+  "FLAGELLANT-SEPSIS_SCOURGE.description": "Запустить [gold]Яд[/gold] цели {TriggerPoison:diff()} раз{InCombat:({CalculatedPoisonDamage:diff()})|}.\n{ComboPower:comboIcons()}: запустить ещё один раз.",
+  "FLAGELLANT-SUFFER_SCOURGE.title": "Страдание (Бич)",
+  "FLAGELLANT-SUFFER_SCOURGE.description": "Получить {MoreMorePower:diff()} [gold]Ещё! Ещё![/gold].\nПолучить {BlackBloodPower:diff()} [gold]Чёрная кровь[/gold]."
 }

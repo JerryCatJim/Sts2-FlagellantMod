@@ -2,7 +2,6 @@ using DD2ModConfig.Code.Abstract;
 using DD2ModConfig.Code.Hooks;
 using DD2ModConfig.Code.Powers;
 using Flagellant.Code.Abstract;
-using Flagellant.Code.Cards.Rare;
 using MegaCrit.Sts2.Core.Commands;
 using MegaCrit.Sts2.Core.Entities.Creatures;
 using MegaCrit.Sts2.Core.Entities.Powers;
@@ -49,7 +48,7 @@ public sealed class SufferPower : FlagellantPowerModel, IAfterStressChanged
         if (base.Owner.GetPower<DoomPower>() is DoomPower DPwr)
         {
             Flash();
-            await PowerCmd.ModifyAmount(new ThrowingPlayerChoiceContext(), DPwr, -DD2Hooks.ModifyHealingHp(Owner, healAmount), base.Owner, ModelDb.Card<Suffer>());
+            await PowerCmd.ModifyAmount(new ThrowingPlayerChoiceContext(), DPwr, -DD2Hooks.ModifyHealingHp(Owner, healAmount), base.Owner, null);
         }
     }
 }

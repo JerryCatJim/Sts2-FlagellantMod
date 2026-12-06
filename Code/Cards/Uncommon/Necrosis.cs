@@ -23,13 +23,18 @@ public class Necrosis : FlagellantCardModel
     {
         if (base.CombatState == null) return;
 
-        await CardAttackWithCustomAnim(this, cardPlay).Execute(choiceContext);
+        int loopCount = 0;
         foreach (Creature creature in base.CombatState.HittableEnemies)
         {
             if (creature.HasPower<PoisonPower>())
             {
-                await CommonActions.ApplySelf<RegenPower>(choiceContext, this);
+                loopCount++;
             }
+        }
+        await CardAttackWithCustomAnim(this, cardPlay).Execute(choiceContext);
+        if (loopCount > 0)
+        {
+            await CommonActions.ApplySelf<RegenPower>(choiceContext, this, DynamicVars["RegenPower"].BaseValue * loopCount);
         }
     }
 }

@@ -21,8 +21,8 @@
   "FLAGELLANT-ACID_RAIN_WANDERER.description": "Deal {Damage:diff()} damage and apply {PoisonPower:diff()} [gold]Poison[/gold] to all enemies.\n{ComboPower:comboIcons()}: Increase damage and [gold]Poison[/gold] by {ComboUpgraded:diff()}.\nLose {LossPercent:diff()}%({LossCurrentHp:diff()}) current HP.",
   "FLAGELLANT-MORE_MORE.title": "More! More!",
   "FLAGELLANT-MORE_MORE.description": "At the start of your turn, gain {MoreMorePower:diff()} [gold]Regen[/gold].",
-  "FLAGELLANT-SUFFER.title": "Suffer",
-  "FLAGELLANT-SUFFER.description": "Whenever you gain [gold]Stress[/gold], heal {HealingPercent:diff()}%({HealingMaxHp:diff()}) HP and remove that much [gold]Doom[/gold].",
+  "FLAGELLANT-SUFFER_WANDERER.title": "Suffer",
+  "FLAGELLANT-SUFFER_WANDERER.description": "Whenever you gain [gold]Stress[/gold], heal {HealingPercent:diff()}%({HealingMaxHp:diff()}) HP and remove that much [gold]Doom[/gold].",
   "FLAGELLANT-SEPSIS_WANDERER.title": "Sepsis",
   "FLAGELLANT-SEPSIS_WANDERER.description": "Deal {Damage:diff()} damage.\nApply {PoisonPower:diff()} [gold]Poison[/gold].\nHeal {HealingPercent:diff()}%({HealingMaxHp:diff()}) HP.",
   "FLAGELLANT-UNDYING.title": "Undying",
@@ -196,5 +196,7 @@
   "FLAGELLANT-SEPSIS_EXANIMATE.title": "Sepsis (Exanimate)",
   "FLAGELLANT-SEPSIS_EXANIMATE.description": "Trigger the target's [gold]Poison[/gold] {TriggerPoison:plural:once|{TriggerPoison:diff()} times}{InCombat:({CalculatedPoisonDamage:diff()})|}.\nSet your current HP to {SetHpPercent:diff()}% of your max HP.",
   "FLAGELLANT-SEPSIS_SCOURGE.title": "Sepsis (Scourge)",
-  "FLAGELLANT-SEPSIS_SCOURGE.description": "Trigger the target's [gold]Poison[/gold] {TriggerPoison:diff()} {TriggerPoison:plural:time|times}{InCombat:({CalculatedPoisonDamage:diff()})|}.\n{ComboPower:comboIcons()}: Trigger it one additional time."
+  "FLAGELLANT-SEPSIS_SCOURGE.description": "Trigger the target's [gold]Poison[/gold] {TriggerPoison:diff()} {TriggerPoison:plural:time|times}{InCombat:({CalculatedPoisonDamage:diff()})|}.\n{ComboPower:comboIcons()}: Trigger it one additional time.",
+  "FLAGELLANT-SUFFER_SCOURGE.title": "Suffer (Scourge)",
+  "FLAGELLANT-SUFFER_SCOURGE.description": "Gain {MoreMorePower:diff()} [gold]More! More![/gold].\nGain {BlackBloodPower:diff()} [gold]Black Blood[/gold]."
 }

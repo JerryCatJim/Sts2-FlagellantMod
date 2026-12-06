@@ -21,8 +21,8 @@
   "FLAGELLANT-ACID_RAIN_WANDERER.description": "对所有敌人造成{Damage:diff()}点伤害，给予{PoisonPower:diff()}层[gold]中毒[/gold]。\n{ComboPower:comboIcons()}：伤害和[gold]中毒[/gold]提高{ComboUpgraded:diff()}点。\n失去{LossPercent:diff()}%({LossCurrentHp:diff()})当前生命。",
   "FLAGELLANT-MORE_MORE.title": "再来，再来！",
   "FLAGELLANT-MORE_MORE.description": "在你的回合开始时，获得{MoreMorePower:diff()}层[gold]再生[/gold]。",
-  "FLAGELLANT-SUFFER.title": "苦楚",
-  "FLAGELLANT-SUFFER.description": "每当你获得[gold]压力[/gold]时，回复{HealingPercent:diff()}%({HealingMaxHp:diff()})生命并移除等量[gold]灾厄[/gold]。",
+  "FLAGELLANT-SUFFER_WANDERER.title": "苦楚",
+  "FLAGELLANT-SUFFER_WANDERER.description": "每当你获得[gold]压力[/gold]时，回复{HealingPercent:diff()}%({HealingMaxHp:diff()})生命并移除等量[gold]灾厄[/gold]。",
   "FLAGELLANT-SEPSIS_WANDERER.title": "败血",
   "FLAGELLANT-SEPSIS_WANDERER.description": "造成{Damage:diff()}点伤害。\n给予{PoisonPower:diff()}层[gold]中毒[/gold]。\n回复{HealingPercent:diff()}%({HealingMaxHp:diff()})生命。",
   "FLAGELLANT-UNDYING.title": "蔑死",
@@ -196,5 +196,7 @@
   "FLAGELLANT-SEPSIS_EXANIMATE.title": "败血·躯壳",
   "FLAGELLANT-SEPSIS_EXANIMATE.description": "触发{TriggerPoison:diff()}次目标的[gold]中毒[/gold]{InCombat:({CalculatedPoisonDamage:diff()})|}。\n将你的当前生命设置为你最大生命值的{SetHpPercent:diff()}%。",
   "FLAGELLANT-SEPSIS_SCOURGE.title": "败血·天灾",
-  "FLAGELLANT-SEPSIS_SCOURGE.description": "触发{TriggerPoison:diff()}次目标的[gold]中毒[/gold]{InCombat:({CalculatedPoisonDamage:diff()})|}。\n{ComboPower:comboIcons()}：多触发一次。"
+  "FLAGELLANT-SEPSIS_SCOURGE.description": "触发{TriggerPoison:diff()}次目标的[gold]中毒[/gold]{InCombat:({CalculatedPoisonDamage:diff()})|}。\n{ComboPower:comboIcons()}：多触发一次。",
+  "FLAGELLANT-SUFFER_SCOURGE.title": "苦楚·天灾",
+  "FLAGELLANT-SUFFER_SCOURGE.description": "获得{MoreMorePower:diff()}层[gold]再来，再来！[/gold]。\n获得{BlackBloodPower:diff()}层[gold]黑血[/gold]。"
 }

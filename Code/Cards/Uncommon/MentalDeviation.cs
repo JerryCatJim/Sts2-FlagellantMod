@@ -26,15 +26,20 @@ public class MentalDeviation : FlagellantCardModel
     {
         if (base.CombatState == null) return;
 
-        await CardAttackWithCustomAnim(this, cardPlay).Execute(choiceContext);
+        int loopCount = 0;
         foreach(Creature creature in base.CombatState.HittableEnemies)
         {
             if(creature.GetPower<ComboPower>() is ComboPower comboP)
             {
                 await PowerCmd.ModifyAmount(choiceContext, comboP, -1, base.Owner.Creature, this);
-                await CommonActions.ApplySelf<StressPower>(choiceContext, this);
-                await CardPileCmd.Draw(choiceContext, base.DynamicVars.Cards.BaseValue, base.Owner);
+                loopCount++;
             }
+        }
+        await CardAttackWithCustomAnim(this, cardPlay).Execute(choiceContext);
+        if (loopCount > 0)
+        {
+            await CommonActions.ApplySelf<StressPower>(choiceContext, this, DynamicVars["StressPower"].BaseValue * loopCount);
+            await CardPileCmd.Draw(choiceContext, base.DynamicVars.Cards.BaseValue * loopCount, base.Owner);
         }
     }
 }

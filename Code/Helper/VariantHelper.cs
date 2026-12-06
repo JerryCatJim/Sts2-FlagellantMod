@@ -57,7 +57,8 @@ public static class VariantHelper
         ModelDb.Card<LashsGift_Wanderer>().Id,
         ModelDb.Card<Deathless_Wanderer>().Id,
         ModelDb.Card<AcidRain_Wanderer>().Id,
-        ModelDb.Card<Sepsis_Wanderer>().Id
+        ModelDb.Card<Sepsis_Wanderer>().Id,
+        ModelDb.Card<Suffer_Wanderer>().Id
     ];
 
     public static readonly IEnumerable<ModelId> ManiacCards =
@@ -65,7 +66,8 @@ public static class VariantHelper
         ModelDb.Card<LashsGift_Maniac>().Id,
         null,
         ModelDb.Card<AcidRain_Maniac>().Id,
-        ModelDb.Card<Sepsis_Maniac>().Id
+        ModelDb.Card<Sepsis_Maniac>().Id,
+        null
     ];
 
     public static readonly IEnumerable<ModelId> ExanimateCards =
@@ -73,7 +75,8 @@ public static class VariantHelper
         ModelDb.Card<LashsGift_Exanimate>().Id,
         null,
         ModelDb.Card<AcidRain_Exanimate>().Id,
-        ModelDb.Card<Sepsis_Exanimate>().Id
+        ModelDb.Card<Sepsis_Exanimate>().Id,
+        null
     ];
 
     public static readonly IEnumerable<ModelId> ScourgeCards =
@@ -81,7 +84,8 @@ public static class VariantHelper
         ModelDb.Card<LashsGift_Scourge>().Id,
         ModelDb.Card<Deathless_Scourge>().Id,
         null,
-        ModelDb.Card<Sepsis_Scourge>().Id
+        ModelDb.Card<Sepsis_Scourge>().Id,
+        ModelDb.Card<Suffer_Scourge>().Id
     ];
 
     private static readonly Dictionary<ModelId, CardFamily> LookupTable;
