@@ -16,9 +16,13 @@ public class ChangePathRelicReward : RelicReward
 
     }
     public ChangePathRelicReward(RelicModel relic, Player player, Rng? rngOverride = null)
+#if STS2_AT_LEAST_0_114_0
         : base(relic, player, rngOverride)
+#elif STS2_AT_LEAST_0_111_0
+        : base(relic, player)
+#endif
     {
-        relic.AssertMutable();
+        //relic.AssertMutable();
     }
 
     protected override async Task<bool> OnSelect()
@@ -31,7 +35,17 @@ public class ChangePathRelicReward : RelicReward
                 ModelDb.Relic<PathScourge>().ToMutable(),
             ]);
         if (picked == null) return false;      // 取消就整条奖励不变，继续待取
-        await RelicCmd.Obtain(picked, Player);  // 选中就发奖
+
+        // 拾取道途遗物后替换掉第一个旧的道途遗物
+        RelicModel? firstToReplace = Player.Relics.FirstOrDefault((RelicModel relic) => relic is PathWanderer && relic != picked);
+        if (firstToReplace != null)
+        {
+            await RelicCmd.Replace(firstToReplace, picked);
+        }
+        else
+        {
+            await RelicCmd.Obtain(picked, Player);
+        }
         return true;
     }
 }

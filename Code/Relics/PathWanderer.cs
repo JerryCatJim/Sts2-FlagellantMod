@@ -18,6 +18,7 @@ namespace Flagellant.Code.Relics;
 [Pool(typeof(FlagellantRelicPool))]
 public class PathWanderer : FlagellantRelicModel
 {
+    public override bool HasUponPickupEffect => true;
     public override bool IsStackable => true;  //遗物可以在本局游戏重复出现
     public override RelicRarity Rarity => RelicRarity.Ancient;
     public virtual VariantType PathType => VariantType.Wanderer;

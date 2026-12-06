@@ -71,5 +71,7 @@ public class Sepsis_Exanimate : Sepsis_Wanderer
         }
         decimal num = Math.Round(Owner.Creature.MaxHp * DynamicVars["SetHpPercent"].BaseValue / 100m, MidpointRounding.AwayFromZero);
         await CreatureCmd.SetCurrentHp(Owner.Creature, num < 1m ? 1m : num);
+        //太单薄了，加个特效
+        NCombatRoom.Instance?.CombatVfxContainer.AddChildSafely(NGaseousImpactVfx.Create(Owner.Creature, new Godot.Color("008000")));  //83eb85
     }
 }
