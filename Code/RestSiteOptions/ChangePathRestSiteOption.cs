@@ -1,8 +1,9 @@
 using BaseLib.Abstracts;
-using Flagellant.Code.Rewards;
+using Flagellant.Code.Relics;
 using MegaCrit.Sts2.Core.Commands;
 using MegaCrit.Sts2.Core.Entities.Players;
 using MegaCrit.Sts2.Core.Localization;
+using MegaCrit.Sts2.Core.Models;
 
 namespace Flagellant.Code.RestSiteOptions;
 
@@ -37,7 +38,26 @@ public sealed class ChangePathRestSiteOption : CustomRestSiteOption
 
     public override async Task<bool> OnSelect()
     {
-        await RewardsCmd.OfferCustom(base.Owner, [new ChangePathRelicReward(Owner)]);
+        //await RewardsCmd.OfferCustom(base.Owner, [new ChangePathRelicReward(Owner)]);
+        RelicModel? picked = await RelicSelectCmd.FromChooseARelicScreen(Owner,
+            [
+                ModelDb.Relic<PathWanderer>().ToMutable(),
+                ModelDb.Relic<PathManiac>().ToMutable(),
+                ModelDb.Relic<PathExanimate>().ToMutable(),
+                ModelDb.Relic<PathScourge>().ToMutable(),
+            ]);
+        if (picked == null) return false; // 跳过遗物选择则不消耗行动次数
+
+        // 拾取道途遗物后替换掉第一个旧的道途遗物
+        RelicModel? firstToReplace = Owner.Relics.FirstOrDefault((RelicModel relic) => relic is PathWanderer && relic != picked);
+        if (firstToReplace != null)
+        {
+            await RelicCmd.Replace(firstToReplace, picked);
+        }
+        else
+        {
+            await RelicCmd.Obtain(picked, Owner);
+        }
         return true;
     }
 }

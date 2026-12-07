@@ -29,8 +29,5 @@
   "FLAGELLANT-PATH_MANIAC.description": "매 전투 시작 시, [gold]굴하지 않는 의지[/gold]를 {UnyieldingPowerAmount}중첩 획득합니다.",
   "FLAGELLANT-PATH_EXANIMATE.title": "무생",
   "FLAGELLANT-PATH_EXANIMATE.flavor": "[red]죽음의 씁쓸한 맛을 한번 시식해 보겠다![/red]",
-  "FLAGELLANT-PATH_EXANIMATE.description": "당신의 생명력이 [green]{LowHealthPercent}%[/green] 이하라면, 적에게 [gold]중독[/gold]을 부여할 때마다, 추가로 [gold]중독[/gold] [blue]{IncreasePoisonAmount}[/blue]를 부여합니다.",
-  "FLAGELLANT-PATH_CHANGE_DISPLAYER.title": "새로운 길만",
-  "FLAGELLANT-PATH_CHANGE_DISPLAYER.flavor": "[red]이 사람은 게을러서 아무것도 쓰지 않았다.[/red]",
-  "FLAGELLANT-PATH_CHANGE_DISPLAYER.description": "새로운 길만 선택하다."
+  "FLAGELLANT-PATH_EXANIMATE.description": "당신의 생명력이 [green]{LowHealthPercent}%[/green] 이하라면, 적에게 [gold]중독[/gold]을 부여할 때마다, 추가로 [gold]중독[/gold] [blue]{IncreasePoisonAmount}[/blue]를 부여합니다."
 }

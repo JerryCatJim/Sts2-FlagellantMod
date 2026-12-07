@@ -29,8 +29,5 @@
   "FLAGELLANT-PATH_MANIAC.description": "At the start of each combat，gain {UnyieldingPowerAmount} [gold]Unyielding[/gold].",
   "FLAGELLANT-PATH_EXANIMATE.title": "Exanimate",
   "FLAGELLANT-PATH_EXANIMATE.flavor": "[red]Let me but sample the bitter taste of death![/red]",
-  "FLAGELLANT-PATH_EXANIMATE.description": "If your HP is [green]{LowHealthPercent}%[/green] or less, whenever you apply [gold]Poison[/gold] to enemies, apply [blue]{IncreasePoisonAmount}[/blue] additional [gold]Poison[/gold].",
-  "FLAGELLANT-PATH_CHANGE_DISPLAYER.title": "New Path",
-  "FLAGELLANT-PATH_CHANGE_DISPLAYER.flavor": "[red]This man is lazy and hasn't written anything.[/red]",
-  "FLAGELLANT-PATH_CHANGE_DISPLAYER.description": "Choose a new path."
+  "FLAGELLANT-PATH_EXANIMATE.description": "If your HP is [green]{LowHealthPercent}%[/green] or less, whenever you apply [gold]Poison[/gold] to enemies, apply [blue]{IncreasePoisonAmount}[/blue] additional [gold]Poison[/gold]."
 }
