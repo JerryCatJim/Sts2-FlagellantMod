@@ -10,8 +10,8 @@
 		<!-->Sts2DllRoot>D:\[Tool] Godot\STS2dll\v0.107</Sts2DllRoot -->
     </PropertyGroup>
 	<PropertyGroup>
-		<Version>0.5.7</Version>
-		<FileVersion>0.5.7</FileVersion>
+		<Version>0.5.8</Version>
+		<FileVersion>0.5.8</FileVersion>
 		<AssemblyVersion>0.0.1</AssemblyVersion>
 	</PropertyGroup>
     <ItemGroup>
