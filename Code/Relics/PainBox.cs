@@ -25,7 +25,11 @@ public class PainBox : FlagellantRelicModel
         HoverTipFactory.FromPower<DoomPower>()
     ];
 
+#if STS2_AT_LEAST_0_115_0
+    public override decimal ModifyHpLostAfterOstyLate(Creature target, decimal amount, ValueProp props, Creature? dealer, CardModel? cardSource, DamagePreviewTiming timing)
+#elif STS2_AT_LEAST_0_111_0
     public override decimal ModifyHpLostAfterOstyLate(Creature target, decimal amount, ValueProp props, Creature? dealer, CardModel? cardSource)
+#endif
     {
         if (!CombatManager.Instance.IsInProgress || target != Owner.Creature || amount <= 0m)
         {
