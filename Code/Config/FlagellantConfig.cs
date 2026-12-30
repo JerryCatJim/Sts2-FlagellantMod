@@ -19,6 +19,7 @@ internal class FlagellantConfig : SimpleModConfig
 
     [ConfigDropdownOverrideLocalization("SKIN_TYPE")]
     public static SkinTypeEnum SkinType { get; set; } = SkinTypeEnum.Default;
+    public static bool ShowHigherRender { get; set; } = true;
 
     [ConfigSection("AnimSection")]
     public static bool ShouldPlayCardAnimAndSound { get; set; } = true;

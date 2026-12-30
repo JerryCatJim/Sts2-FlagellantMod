@@ -13,6 +13,8 @@ namespace Flagellant.Code.Cards.PathsAltered;
 [Pool(typeof(FlagellantCardPool))]
 public class Suffer_Wanderer : FlagellantCardModel
 {
+    // 仅父类 漫游卡牌 可在战斗内生成，其子类变种不可以（按理应该动态判断当前道途，但是CanBeGeneratedInCombat只能静态）
+    public override bool CanBeGeneratedInCombat => GetType() == typeof(Suffer_Wanderer);
     protected override string CardName => "suffer";
     public Suffer_Wanderer() : base(1, CardType.Power, CardRarity.Rare, TargetType.Self)
     {

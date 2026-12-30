@@ -111,7 +111,9 @@ public class PathWanderer : FlagellantRelicModel
             }
         }
     }
-    public override async Task AfterCardGeneratedForCombat(CardModel card, Player? creator)
+    // 这段代码本来是处理战斗内生成了非当前道途的 道途卡牌 时，将其再变形的，但是在处理 费用迁移 时没什么好办法
+    // 所以直接决定把所有道途变种卡牌设置为 CanBeGeneratedInCombat = false，然后也删除了这段变形后处理
+    /*public override async Task AfterCardGeneratedForCombat(CardModel card, Player? creator)
     {
         //本来想给每个具体的变体卡（包括漫游者）设置 CanBeGeneratedInCombat 条件的
         //但是条件里用到了Owner.Relics，在查询时Owner.getter触发了AssertMutable断言，因为卡牌此时不是实例
@@ -130,7 +132,7 @@ public class PathWanderer : FlagellantRelicModel
                 await CardCmd.Transform(card, targetCard);
             }
         }
-    }
+    }*/
     public override CardCreationOptions ModifyCardRewardCreationOptions(Player player, CardCreationOptions options)
     {
         if (player != Owner || !FlagellantHelper.CheckIsTheLastPathRelic(Owner, this))

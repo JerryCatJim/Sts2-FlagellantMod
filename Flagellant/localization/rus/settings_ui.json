@@ -23,5 +23,6 @@
   "FLAGELLANT-SKIN_TYPE.Maniac": "Облик маньяка",
   "FLAGELLANT-SKIN_TYPE.Scourge": "Облик бича",
   "FLAGELLANT-SKIN_TYPE.Infernal": "Инфернальный облик",
-  "FLAGELLANT-SKIN_TYPE.Origin": "Изначальный облик"
+  "FLAGELLANT-SKIN_TYPE.Origin": "Изначальный облик",
+  "FLAGELLANT-SHOW_HIGHER_RENDER.title": "Отрисовка персонажа в высоком разрешении (Может потреблять больше ресурсов)"
 }

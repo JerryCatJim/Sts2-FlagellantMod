@@ -23,5 +23,6 @@
   "FLAGELLANT-SKIN_TYPE.Maniac": "광인",
   "FLAGELLANT-SKIN_TYPE.Scourge": "재앙",
   "FLAGELLANT-SKIN_TYPE.Infernal": "심연옥",
-  "FLAGELLANT-SKIN_TYPE.Origin": "오리진"
+  "FLAGELLANT-SKIN_TYPE.Origin": "오리진",
+  "FLAGELLANT-SHOW_HIGHER_RENDER.title": "고화질로 캐릭터 렌더링 (성능을 더 많이 잡아먹을 수 있어요)"
 }

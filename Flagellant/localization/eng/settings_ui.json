@@ -23,5 +23,6 @@
   "FLAGELLANT-SKIN_TYPE.Maniac": "Maniac",
   "FLAGELLANT-SKIN_TYPE.Scourge": "Scourge",
   "FLAGELLANT-SKIN_TYPE.Infernal": "Infernal",
-  "FLAGELLANT-SKIN_TYPE.Origin": "Origin"
+  "FLAGELLANT-SKIN_TYPE.Origin": "Origin",
+  "FLAGELLANT-SHOW_HIGHER_RENDER.title": "Render character in HD (Could use more resources)"
 }

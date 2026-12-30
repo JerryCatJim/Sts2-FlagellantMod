@@ -23,5 +23,6 @@
   "FLAGELLANT-SKIN_TYPE.Maniac": "狂人",
   "FLAGELLANT-SKIN_TYPE.Scourge": "天灾",
   "FLAGELLANT-SKIN_TYPE.Infernal": "渊狱",
-  "FLAGELLANT-SKIN_TYPE.Origin": "起源"
+  "FLAGELLANT-SKIN_TYPE.Origin": "起源",
+  "FLAGELLANT-SHOW_HIGHER_RENDER.title": "高清化角色（可能更吃性能）"
 }
